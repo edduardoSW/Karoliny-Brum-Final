@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Karoliny Brum | Clínica de Estética</title>
+    <meta
+      name="description"
+      content="Clínica de estética premium em Vila Velha. Tratamentos faciais, corporais e bem-estar com profissionais especializados."
+    />
+    <meta name="author" content="Karoliny Brum" />
+    <meta property="og:title" content="Karoliny Brum | Clínica de Estética" />
+    <meta property="og:description" content="Cuide de você com quem entende de beleza e bem-estar." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Montserrat:wght@200;300;400&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./main.js"></script>
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <nav class="nav container">
+        <a class="brand" href="#home">
+          <div class="brand__logo">KB</div>
+          <div class="brand__text">
+            <span class="brand__name">KAROLINY BRUM</span>
+            <span class="brand__tagline">ESTÉTICA AVANÇADA</span>
+          </div>
+        </a>
+        <ul class="nav__links" data-desktop-links>
+          <li><a class="nav__link" href="#home">Home</a></li>
+          <li><a class="nav__link" href="#quem-somos">Quem Somos</a></li>
+          <li><a class="nav__link" href="#avaliacoes">Avaliações</a></li>
+          <li><a class="nav__link" href="#procedimentos">Procedimentos</a></li>
+          <li><a class="nav__link" href="#mentoria-vip">Mentoria VIP</a></li>
+          <li><a class="nav__link" href="#localizacao">Localização</a></li>
+          <li><a class="nav__link" href="#contato">Contato</a></li>
+        </ul>
+        <a class="btn btn--primary nav__cta" href="#contato">Agendar</a>
+        <button class="nav__toggle" type="button" aria-label="Menu" data-menu-toggle>
+          <i class="fas fa-bars" data-menu-icon></i>
+        </button>
+      </nav>
+      <div class="nav__mobile" data-mobile-menu aria-hidden="true">
+        <ul class="nav__mobile-list">
+          <li><a class="nav__mobile-link" href="#home" data-menu-link>Home</a></li>
+          <li><a class="nav__mobile-link" href="#quem-somos" data-menu-link>Quem Somos</a></li>
+          <li><a class="nav__mobile-link" href="#avaliacoes" data-menu-link>Avaliações</a></li>
+          <li><a class="nav__mobile-link" href="#procedimentos" data-menu-link>Procedimentos</a></li>
+          <li><a class="nav__mobile-link" href="#mentoria-vip" data-menu-link>Mentoria VIP</a></li>
+          <li><a class="nav__mobile-link" href="#localizacao" data-menu-link>Localização</a></li>
+          <li><a class="nav__mobile-link" href="#contato" data-menu-link>Contato</a></li>
+          <li>
+            <a class="btn btn--primary nav__mobile-cta" href="#contato" data-menu-link>
+              Agende sua consulta
+            </a>
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <a
+      class="whatsapp-fab"
+      href="https://wa.me/5527997958981?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20cl%C3%ADnica.%20Poderia%20me%20ajudar%3F"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <i class="fab fa-whatsapp whatsapp-fab__icon"></i>
+      <span class="whatsapp-fab__text">Agende sua consulta</span>
+    </a>
+
+    <main>
+      <section id="home" class="section section--hero">
+        <div class="hero-watermark reveal">KB</div>
+        <div class="container hero">
+          <div class="hero__content">
+            <span class="subtitle reveal reveal-delay-1">Estética Avançada de Alto Padrão</span>
+            <h1 class="title hero__title reveal reveal-delay-2">
+              Onde a ciência e a arte se encontram para <br>
+              <em>realçar sua beleza única.</em>
+            </h1>
+            <p class="hero__lead reveal reveal-delay-3">
+              Procedimentos exclusivos e personalizados com a Dra. Karoliny Brum, 
+              focados em naturalidade, sofisticação e resultados excepcionais.
+            </p>
+            <div class="hero__actions reveal reveal-delay-3">
+              <a class="btn btn--primary" href="#contato">Agendar Avaliação</a>
+              <a class="btn btn--outline" href="#antes-depois">Ver Procedimentos</a>
+            </div>
+          </div>
+          <div class="hero__media reveal">
+            <div class="hero__image-wrapper hero-carousel-container" tabindex="0" aria-label="Galeria de imagens da Clínica Dra. Karoliny Brum">
+              <div class="hero-carousel" data-hero-carousel>
+                <div class="hero-carousel__slides" data-hero-carousel-slides>
+                  <!-- Os slides serão injetados dinamicamente via JavaScript para facilitar manutenção -->
+                </div>
+                
+                <!-- Navegação Manual: Setas -->
+                <button class="hero-carousel__btn hero-carousel__btn--prev" data-hero-carousel-prev aria-label="Ir para a imagem anterior">
+                  <i class="fas fa-chevron-left" aria-hidden="true"></i>
+                </button>
+                <button class="hero-carousel__btn hero-carousel__btn--next" data-hero-carousel-next aria-label="Ir para a próxima imagem">
+                  <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                </button>
+
+                <!-- Navegação Manual: Bolinhas (Dots) -->
+                <div class="hero-carousel__dots" data-hero-carousel-dots></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="container cards cards--3">
+          <article class="card reveal reveal-delay-1">
+            <div class="card__icon">
+              <i class="fas fa-user-doctor"></i>
+            </div>
+            <h3 class="card__title">Profissionais Especializados</h3>
+            <p class="card__text">
+              Equipe treinada e apaixonada pelo que faz, sempre atualizada com as melhores técnicas.
+            </p>
+          </article>
+          <article class="card reveal reveal-delay-2">
+            <div class="card__icon">
+              <i class="fas fa-microchip"></i>
+            </div>
+            <h3 class="card__title">Tecnologia de Ponta</h3>
+            <p class="card__text">
+              Equipamentos modernos que garantem segurança, conforto e resultados visíveis.
+            </p>
+          </article>
+          <article class="card reveal reveal-delay-3">
+            <div class="card__icon">
+              <i class="fas fa-spa"></i>
+            </div>
+            <h3 class="card__title">Conforto e Bem-Estar</h3>
+            <p class="card__text">
+              Um ambiente acolhedor e sofisticado, pensado para transformar sua experiência.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section id="quem-somos" class="section section--nude">
+        <div class="container section__head section__head--center reveal">
+          <span class="subtitle">Nossa Essência</span>
+          <h2 class="title">Excelência em cada detalhe</h2>
+          <p class="section__lead">
+            Fundada pela Dra. Karoliny Brum, nossa clínica é um refúgio de sofisticação onde cada 
+            procedimento é uma obra de arte. Buscamos a harmonia perfeita entre saúde e estética.
+          </p>
+        </div>
+        <div class="container cards cards--3">
+          <div class="card reveal reveal-delay-1">
+            <span class="card__hero-icon"><i class="fas fa-microscope"></i></span>
+            <h3 class="card__title">Ciência e Tecnologia</h3>
+            <p class="card__text">
+              Utilizamos os equipamentos mais modernos e as técnicas mais
+              avançadas para garantir resultados seguros e eficazes.
+            </p>
+          </div>
+          <div class="card reveal reveal-delay-2">
+            <span class="card__hero-icon"><i class="fas fa-magic"></i></span>
+            <h3 class="card__title">Naturalidade</h3>
+            <p class="card__text">
+              Nosso foco é realçar sua beleza de forma sutil, respeitando suas
+              características e promovendo um aspecto jovial e descansado.
+            </p>
+          </div>
+          <div class="card reveal reveal-delay-3">
+            <span class="card__hero-icon"><i class="fas fa-gem"></i></span>
+            <h3 class="card__title">Exclusividade</h3>
+            <p class="card__text">
+              Cada paciente é única. Nossos protocolos são 100% personalizados
+              para atender às suas necessidades e desejos específicos.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="avaliacoes" class="section">
+        <div class="container section__head section__head--center reveal">
+          <span class="subtitle">Depoimentos</span>
+          <h2 class="title">A experiência de nossas pacientes</h2>
+        </div>
+
+        <div class="container">
+          <div class="reviews reviews--desktop">
+            <article class="review card reveal reveal-delay-1">
+              <p class="review__text">
+                "Atendimento impecável! Saí da clínica me sentindo renovada. A Karoliny tem mãos de
+                fada e o ambiente é super acolhedor."
+              </p>
+              <div class="review__bottom">
+                <p class="review__name">Mariana Silva</p>
+              </div>
+            </article>
+
+            <article class="review card reveal reveal-delay-2">
+              <p class="review__text">
+                "Resultados incríveis no meu tratamento facial. Profissionais super preparadas e
+                tecnologia de ponta. Recomendo demais!"
+              </p>
+              <div class="review__bottom">
+                <p class="review__name">Juliana Costa</p>
+              </div>
+            </article>
+
+            <article class="review card reveal reveal-delay-3">
+              <p class="review__text">
+                "Me sinto em casa toda vez que venho. O cuidado com cada detalhe faz toda a
+                diferença. Minha autoestima agradece!"
+              </p>
+              <div class="review__bottom">
+                <p class="review__name">Patrícia Almeida</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="reviews reviews--mobile" data-review-carousel>
+            <article class="review card" data-review-card>
+              <div class="review__top">
+                <div>
+                  <p class="review__name" data-review-name></p>
+                  <div class="review__stars" aria-hidden="true">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                  </div>
+                </div>
+              </div>
+              <p class="review__text" data-review-text></p>
+            </article>
+
+            <div class="reviews__controls">
+              <button class="icon-btn" type="button" aria-label="Anterior" data-review-prev>
+                <i class="fas fa-chevron-left"></i>
+              </button>
+              <div class="reviews__dots" aria-hidden="true" data-review-dots></div>
+              <button class="icon-btn" type="button" aria-label="Próximo" data-review-next>
+                <i class="fas fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seção: Procedimentos -->
+      <section id="procedimentos" class="section section--beige">
+        <div class="container section__head section__head--center reveal">
+          <span class="subtitle">Nossos Procedimentos</span>
+          <h2 class="title">Tratamentos Realizados pela Dra. Karoliny Brum</h2>
+        </div>
+        <div class="container cards cards--3">
+          <article class="card reveal reveal-delay-1">
+            <h3 class="card__title">Toxina Botulínica</h3>
+            <p class="card__text">
+              Tratamento para suavizar rugas e linhas de expressão, promovendo um aspecto mais jovial e relaxado.
+            </p>
+          </article>
+          <article class="card reveal reveal-delay-1">
+            <h3 class="card__title">Preenchimento de Olheira</h3>
+            <p class="card__text">
+              Procedimento para atenuar a profundidade das olheiras, recuperando a luminosidade da região dos olhos.
+            </p>
+          </article>
+          <article class="card reveal reveal-delay-2">
+            <h3 class="card__title">Bioestimulador de Colágeno</h3>
+            <p class="card__text">
+              Estimula a produção natural de colágeno, melhorando a firmeza e elasticidade da pele a longo prazo.
+            </p>
+          </article>
+          <article class="card reveal reveal-delay-2">
+            <h3 class="card__title">Preenchimento Terço Inferior</h3>
+            <p class="card__text">
+              Harmonização da região do mento, mandíbula e queixo, promovendo contornos mais definidos.
+            </p>
+          </article>
+          <article class="card reveal reveal-delay-3">
+            <h3 class="card__title">Estética Regenerativa</h3>
+            <p class="card__text">
+              Tratamentos que utilizam o próprio potencial regenerativo do corpo para rejuvenescimento.
+            </p>
+          </article>
+          <article class="card reveal reveal-delay-3">
+            <h3 class="card__title">Preenchimento Labial</h3>
+            <p class="card__text">
+              Aumento e definição dos lábios com naturalidade, respeitando as características individuais.
+            </p>
+          </article>
+          <article class="card reveal reveal-delay-3">
+            <h3 class="card__title">Harmonização Glútea</h3>
+            <p class="card__text">
+              Procedimento para definir e harmonizar o contorno glúteo, promovendo um aspecto mais volumoso e rejuvenescido.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ABA: Antes e Depois (conteúdo principal) -->
+      <section class="aba-antes-depois" id="antes-depois" aria-labelledby="ab-title">
+        <div class="aba-antes-depois__container">
+          <header class="aba-antes-depois__hero">
+            <div class="ab-reveal" style="--d: 0">
+              <span class="aba-antes-depois__kicker">
+                <span class="aba-antes-depois__dot" aria-hidden="true"></span>
+                Antes &amp; Depois
+              </span>
+              <h2 class="aba-antes-depois__title" id="ab-title">
+                Transformações <strong>reais</strong>, com técnica e cuidado
+              </h2>
+              <p class="aba-antes-depois__lead">
+                Arraste a barra em cada caso para revelar o resultado. Clique para abrir o modal com
+                fotos maiores e detalhes do procedimento.
+              </p>
+            </div>
+
+            <div class="aba-antes-depois__meta ab-reveal" style="--d: 1">
+              <div class="aba-antes-depois__pill">
+                <i class="fas fa-hand-sparkles" aria-hidden="true"></i>
+                Scrub interativo (toque/arrastar)
+              </div>
+              <div class="aba-antes-depois__pill">
+                <i class="fas fa-shield-heart" aria-hidden="true"></i>
+                Protocolos personalizados
+              </div>
+            </div>
+          </header>
+
+          <div class="ab-timeline">
+            <div class="ab-grid" data-ab-grid>
+              <article
+                class="ab-card ab-reveal"
+                style="--d: 0"
+                data-tone="gold"
+                data-proc="Bioestimulador de Colágeno"
+                data-copy="Estímulo da produção natural de colágeno para firmeza e melhora da textura da pele."
+                data-focus="Firmeza e elasticidade"
+                data-time="Plano conforme avaliação"
+                data-before="images/bio1.png"
+                data-after="images/bio2.png"
+              >
+                <div class="ab-card__head">
+                  <div class="ab-card__badge">Face</div>
+                  <div>
+                    <h3 class="ab-card__title">Bioestimulador de Colágeno</h3>
+                    <p class="ab-card__desc">
+                      Estímulo natural de colágeno para melhoria da firmeza e textura cutânea. Compare o
+                      antes e depois com o scrub.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="ab-compare" data-compare>
+                  <img class="ab-compare__img" alt="Antes" loading="lazy" />
+                  <div class="ab-compare__after">
+                    <img class="ab-compare__img" alt="Depois" loading="lazy" />
+                  </div>
+                  <div class="ab-compare__handle" aria-hidden="true">
+                    <span class="ab-compare__bar"></span>
+                    <span class="ab-compare__knob"><i class="fas fa-arrows-left-right"></i></span>
+                  </div>
+                  <div class="ab-compare__labels" aria-hidden="true">
+                    <span class="ab-compare__label">Antes</span>
+                    <span class="ab-compare__label">Depois</span>
+                  </div>
+                  <input
+                    class="ab-compare__range"
+                    type="range"
+                    min="0"
+                    max="100"
+                    value="56"
+                    aria-label="Arraste para comparar o antes e depois"
+                  />
+                </div>
+
+                <div class="ab-card__actions">
+                  <button class="ab-btn ab-btn--primary" type="button" data-open>
+                    Ver detalhes <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  </button>
+                  <button class="ab-btn ab-btn--ghost" type="button" data-jump>
+                    Ir para o scrub <i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </article>
+
+              <article
+                class="ab-card ab-reveal"
+                style="--d: 1"
+                data-tone="rose"
+                data-proc="Preenchimento labial"
+                data-copy="Harmonização com proporção e leveza. Realce do volume e contorno com naturalidade."
+                data-focus="Simetria e hidratação"
+                data-time="Procedimento rápido"
+                data-before="images/lab2.png"
+                data-after="images/lab1.png"
+              >
+                <div class="ab-card__head">
+                  <div class="ab-card__badge">Face</div>
+                  <div>
+                    <h3 class="ab-card__title">Preenchimento labial</h3>
+                    <p class="ab-card__desc">
+                      Resultado “glossy” e equilibrado. Arraste a barra para comparar o contorno e o
+                      volume com precisão.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="ab-compare" data-compare>
+                  <img class="ab-compare__img" alt="Antes" loading="lazy" />
+                  <div class="ab-compare__after">
+                    <img class="ab-compare__img" alt="Depois" loading="lazy" />
+                  </div>
+                  <div class="ab-compare__handle" aria-hidden="true">
+                    <span class="ab-compare__bar"></span>
+                    <span class="ab-compare__knob"><i class="fas fa-arrows-left-right"></i></span>
+                  </div>
+                  <div class="ab-compare__labels" aria-hidden="true">
+                    <span class="ab-compare__label">Antes</span>
+                    <span class="ab-compare__label">Depois</span>
+                  </div>
+                  <input
+                    class="ab-compare__range"
+                    type="range"
+                    min="0"
+                    max="100"
+                    value="52"
+                    aria-label="Arraste para comparar o antes e depois"
+                  />
+                </div>
+
+                <div class="ab-card__actions">
+                  <button class="ab-btn ab-btn--primary" type="button" data-open>
+                    Ver detalhes <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  </button>
+                  <button class="ab-btn ab-btn--ghost" type="button" data-jump>
+                    Ir para o scrub <i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </article>
+
+              <article
+                class="ab-card ab-reveal"
+                style="--d: 2"
+                data-tone="mauve"
+                data-proc="Harmonização Glútea"
+                data-copy="Definição e contorno glúteo com naturalidade, volume e posição mais equilibrados."
+                data-focus="Contorno e projeção"
+                data-time="Avaliação personalizada"
+                data-before="images/gl2.png"
+                data-after="images/gl1.png"
+              >
+                <div class="ab-card__head">
+                  <div class="ab-card__badge">Corpo</div>
+                  <div>
+                    <h3 class="ab-card__title">Harmonização Glútea</h3>
+                    <p class="ab-card__desc">
+                      Procedimento que realça o contorno glúteo e melhora a projeção de forma equilibrada.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="ab-compare" data-compare>
+                  <img class="ab-compare__img" alt="Antes" loading="lazy" />
+                  <div class="ab-compare__after">
+                    <img class="ab-compare__img" alt="Depois" loading="lazy" />
+                  </div>
+                  <div class="ab-compare__handle" aria-hidden="true">
+                    <span class="ab-compare__bar"></span>
+                    <span class="ab-compare__knob"><i class="fas fa-arrows-left-right"></i></span>
+                  </div>
+                  <div class="ab-compare__labels" aria-hidden="true">
+                    <span class="ab-compare__label">Antes</span>
+                    <span class="ab-compare__label">Depois</span>
+                  </div>
+                  <input
+                    class="ab-compare__range"
+                    type="range"
+                    min="0"
+                    max="100"
+                    value="60"
+                    aria-label="Arraste para comparar o antes e depois"
+                  />
+                </div>
+
+                <div class="ab-card__actions">
+                  <button class="ab-btn ab-btn--primary" type="button" data-open>
+                    Ver detalhes <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  </button>
+                  <button class="ab-btn ab-btn--ghost" type="button" data-jump>
+                    Ir para o scrub <i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="ab-surpresa ab-reveal" style="--d: 3">
+            <button class="ab-surpresa__btn" type="button" data-surpresa>
+              Surpreenda-me <i class="fas fa-dice" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+
+        <dialog class="ab-modal" data-modal>
+          <div class="ab-modal__top">
+            <h3 class="ab-modal__title" data-modal-title></h3>
+            <button class="ab-modal__close" type="button" data-modal-close aria-label="Fechar">
+              <i class="fas fa-xmark"></i>
+            </button>
+          </div>
+          <div class="ab-modal__body">
+            <div>
+              <p class="ab-modal__copy" data-modal-copy></p>
+              <ul class="ab-modal__list" data-modal-list></ul>
+              <div class="ab-modal__gallery" data-modal-gallery></div>
+            </div>
+            <aside class="ab-modal__side">
+              <h4>Observações</h4>
+              <p>
+                Os resultados variam de pessoa para pessoa. A avaliação profissional define o melhor
+                protocolo para seus objetivos.
+              </p>
+            </aside>
+          </div>
+        </dialog>
+
+        <!-- Script moved to `main.js` to keep HTML clean -->
+      </section>
+
+      <!-- ===================================================
+           SEÇÃO: Mentoria VIP — Dra. Karoliny Brum
+           Posição: Entre "Antes e Depois" e "Localização"
+           =================================================== -->
+      <section id="mentoria-vip" class="section section--nude mentoria-vip" aria-labelledby="mentoria-vip-title">
+        <div class="container mentoria-vip__grid">
+
+          <!-- COLUNA ESQUERDA: Conteúdo textual -->
+          <div class="mentoria-vip__content">
+
+            <!-- Kicker / badge superior — segue padrão .subtitle do projeto -->
+            <span class="subtitle reveal reveal-delay-1">Formação &amp; Capacitação</span>
+
+            <!-- Título principal — fonte serif, peso 300, itálico no destaque -->
+            <h2 class="title mentoria-vip__title reveal reveal-delay-2" id="mentoria-vip-title">
+              Mentoria VIP com a<br>
+              <em>Dra. Karoliny Brum</em>
+            </h2>
+
+            <!-- Lead: proposta de valor em uma linha -->
+            <p class="mentoria-vip__lead reveal reveal-delay-2">
+              Aprenda na prática, ao lado de quem vive a estética com paixão, técnica e resultado.
+            </p>
+
+            <!-- Lista de diferenciais com ícones dourados -->
+            <ul class="mentoria-vip__list reveal reveal-delay-3" aria-label="Diferenciais da Mentoria VIP">
+              <li class="mentoria-vip__item">
+                <i class="fas fa-circle-check mentoria-vip__check" aria-hidden="true"></i>
+                <span>Mentorias <strong>presenciais</strong> voltadas para alunos e profissionais da estética</span>
+              </li>
+              <li class="mentoria-vip__item">
+                <i class="fas fa-circle-check mentoria-vip__check" aria-hidden="true"></i>
+                <span>Treinamentos <strong>hands-on</strong> com procedimentos reais — muito além da teoria</span>
+              </li>
+              <li class="mentoria-vip__item">
+                <i class="fas fa-circle-check mentoria-vip__check" aria-hidden="true"></i>
+                <span>Acompanhamento <strong>próximo e personalizado</strong> da Dra. Karoliny durante toda a jornada</span>
+              </li>
+              <li class="mentoria-vip__item">
+                <i class="fas fa-circle-check mentoria-vip__check" aria-hidden="true"></i>
+                <span>Os mesmos <strong>protocolos exclusivos</strong> que ela aplica diariamente na clínica</span>
+              </li>
+              <li class="mentoria-vip__item">
+                <i class="fas fa-circle-check mentoria-vip__check" aria-hidden="true"></i>
+                <span>Para quem quer se <strong>destacar no mercado</strong> com segurança e excelência</span>
+              </li>
+            </ul>
+
+            <!-- Parágrafo de credibilidade com bordel gold à esquerda -->
+            <p class="mentoria-vip__body reveal reveal-delay-3">
+              Cada mentoria é uma experiência completa: você aprende vendo, praticando e sendo guiada
+              por quem domina o ofício. A Dra. Karoliny compartilha sua trajetória, seus protocolos
+              e tudo que a levou a construir uma clínica de referência em Vila Velha.
+            </p>
+
+            <!-- CTA + nota de escassez/urgência -->
+            <div class="mentoria-vip__cta reveal reveal-delay-3">
+              <a
+                class="btn btn--primary mentoria-vip__btn"
+                href="https://wa.me/5527997958981?text=Ol%C3%A1!%20Tenho%20interesse%20na%20Mentoria%20VIP%20da%20Dra.%20Karoliny.%20Pode%20me%20enviar%20mais%20informa%C3%A7%C3%B5es%3F"
+                target="_blank"
+                rel="noopener noreferrer"
+                id="mentoria-vip-cta"
+              >
+                <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                Quero garantir minha vaga
+              </a>
+              <p class="mentoria-vip__note">
+                <i class="fas fa-users" aria-hidden="true"></i>
+                Vagas limitadas · Turmas reduzidas para experiência exclusiva
+              </p>
+            </div>
+
+          </div><!-- /mentoria-vip__content -->
+
+          <!-- COLUNA DIREITA: Imagem retrato -->
+          <div class="mentoria-vip__media reveal">
+            <!-- Container com aspect-ratio 3:4 para foto retrato de celular.
+                 object-position: center top preserva rosto mesmo com crop. -->
+            <div class="mentoria-vip__img-wrapper">
+              <img
+                class="mentoria-vip__img"
+                src="images/IMG_9994.jpeg"
+                alt="Dra. Karoliny Brum durante mentoria VIP, orientando aluna em procedimento estético prático"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <!-- Badge fora do wrapper (que tem overflow:hidden) para não ser cortado -->
+            <div class="mentoria-vip__badge" aria-hidden="true">
+              <span class="mentoria-vip__badge-icon">
+                <i class="fas fa-star"></i>
+              </span>
+              <span>Mentoria<br><strong>VIP</strong></span>
+            </div>
+          </div><!-- /mentoria-vip__media -->
+
+        </div><!-- /mentoria-vip__grid -->
+      </section>
+      <!-- /SEÇÃO Mentoria VIP -->
+
+      <section id="localizacao" class="section section--lilac">
+        <div class="container section__head section__head--center">
+          <h2 class="title title-underline">Localização</h2>
+        </div>
+        <div class="container split">
+          <div class="map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3741.056!2d-40.3015547!3d-20.3332402!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xb8162450aea971%3A0x93e8237f8ba240b6!2sR.%20Walace%20Rodrigues%20de%20Freitas%2C%2095%20-%20Jaburuna%2C%20Vila%20Velha%20-%20ES%2C%2029100-630!5e0!3m2!1spt-BR!2sbr!4v1716800000000"
+              class="map__frame"
+              loading="lazy"
+              title="Mapa Karoliny Brum"
+            ></iframe>
+          </div>
+          <div class="panel">
+            <div class="info">
+              <div class="info__icon"><i class="fas fa-location-dot"></i></div>
+              <div>
+                <p class="info__title">Endereço</p>
+                <p class="info__text">
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=Rua+Walace+Rodrigues+de+Freitas,+95,+Térreo,+Vila+Velha+-+ES,+29100-630"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Rua Walace Rodrigues de Freitas, n° 95, Térreo<br />
+                    Vila Velha - Es, 29100-630
+                  </a>
+                </p>
+              </div>
+            </div>
+            <div class="info">
+              <div class="info__icon"><i class="fas fa-clock"></i></div>
+              <div>
+                <p class="info__title">Horário de Funcionamento</p>
+                <p class="info__text">
+                  Segunda a Sexta: 9h às 20h<br />
+                  Sábado: 9h às 16h
+                </p>
+              </div>
+            </div>
+            <div class="info">
+              <div class="info__icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <p class="info__title">Telefone</p>
+                <p class="info__text">
+                  <a
+                    href="https://wa.me/5527997958981?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20cl%C3%ADnica.%20Poderia%20me%20ajudar%3F"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    (27) 997958981
+                  </a>
+                </p>
+              </div>
+            </div>      
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" class="section">
+        <div class="container section__head section__head--center">
+          <h2 class="title title-underline">Contato</h2>
+          <p class="section__lead">Vamos conversar? Estamos prontas para acolher você.</p>
+        </div>
+
+        <div class="container split">
+          <div class="panel panel--lilac">
+            <div class="info">
+              <div class="info__icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <p class="info__title">Telefone</p>
+                <p class="info__text">
+                  <a
+                    href="https://wa.me/5527997958981?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20cl%C3%ADnica.%20Poderia%20me%20ajudar%3F"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    (27) 997958981
+                  </a>
+                </p>
+              </div>
+            </div>
+            <div class="info">
+              <div class="info__icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <p class="info__title">Email</p>
+                <p class="info__text">
+                  <a href="mailto:karolinybrumesteticaavancada@gmail.com">
+                    karolinybrumesteticaavancada@gmail.com
+                  </a>
+                </p>
+              </div>
+            </div>
+            <div class="info">
+              <div class="info__icon"><i class="fas fa-location-dot"></i></div>
+              <div>
+                <p class="info__title">Endereço</p>
+                <p class="info__text">
+                  <a
+                    href=https://www.google.com/maps/place/R.+Walace+Rodrigues+de+Freitas+-+Jaburuna,+Vila+Velha+-+ES,+29100-630/@-20.3332578,-40.3015337,17z/data=!3m1!4b1!4m6!3m5!1s0xb8162450aea971:0x93e8237f8ba240b6!8m2!3d-20.3332402!4d-40.3015547!16s%2Fg%2F11c0r5b6yk?hl=pt-BR&entry=ttu&g_ep=EgoyMDI2MDUyMC4wIKXMDSoASAFQAw%3D%3D
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Rua Walace Rodrigues de Freitas, n° 95, Térreo<br />
+                    Vila Velha - ES, 29100-630
+                  </a>
+                </p>
+              </div>
+            </div>
+            <div class="info">
+              <div class="info__icon"><i class="fab fa-instagram"></i></div>
+              <div>
+                <p class="info__title">Instagram</p>
+                <p class="info__text">
+                  <a
+                    href="https://www.instagram.com/drakarolinybrum/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    @drakarolinybrum
+                  </a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <form class="form panel" data-contact-form>
+            <input class="field" name="nome" placeholder="Seu nome" autocomplete="name" />
+            <input
+              class="field"
+              name="email"
+              placeholder="Seu email"
+              type="email"
+              autocomplete="email"
+            />
+            <input class="field" name="telefone" placeholder="Seu telefone" autocomplete="tel" />
+            <textarea class="field field--textarea" name="mensagem" placeholder="Sua mensagem"></textarea>
+            <button class="btn btn--primary form__submit" type="submit">
+              <i class="fab fa-whatsapp"></i> Agendar pelo WhatsApp
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer section--lilac">
+      <div class="container footer__inner">
+        <p class="footer__copy">© 2026 Karoliny Brum Clínica de Estética feito por EJUVV- Todos os direitos reservados</p>
+        <div class="footer__social">
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
